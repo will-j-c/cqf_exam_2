@@ -9,6 +9,7 @@ numpy = "*"
 scipy = "*"
 jupyter = "*"
 plotly = "*"
+tabulate = "*"
 
 [dev-packages]
 
