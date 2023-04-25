@@ -10,6 +10,7 @@ scipy = "*"
 jupyter = "*"
 plotly = "*"
 tabulate = "*"
+jupyter-contrib-nbextensions = "*"
 
 [dev-packages]
 
