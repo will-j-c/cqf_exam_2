@@ -13,6 +13,7 @@ tabulate = "*"
 jupyter-contrib-nbextensions = "*"
 
 [dev-packages]
+nbmerge = "*"
 
 [requires]
 python_version = "3.10"
